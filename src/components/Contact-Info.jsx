@@ -10,10 +10,7 @@ export function ContactInfo() {
           We'd love to hear from you! Whether you're looking for renewable energy solutions, partnership opportunities,
           or career information – our team  is here to help. Reach out to us, and we'll get back to you shortly.
         </p>
-        <p className="text-sm sm:text-sm md:text-base lg:text-base text-[#293E52]">
-          We'd love to hear from you! Whether you're looking for renewable energy solutions, partnership opportunities,
-          or career information – our team  is here to help. Reach out to us, and we'll get back to you shortly.
-        </p>
+        
       </div>
 
       {/* Contact Details */}
