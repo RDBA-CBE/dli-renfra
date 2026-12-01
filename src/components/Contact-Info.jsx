@@ -7,7 +7,7 @@ export function ContactInfo() {
       <div className="space-y-4">
         <h1 className="text-2xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#293E52]">Get in Touch with <br /> DLI</h1>
         <p className="text-sm sm:text-sm md:text-base lg:text-base text-[#293E52]">
-          We'd love to hear from you! Whether you're looking for renewable energy solutions, partnership opportunities,
+          We'd love to hear from you! Whether you're looking for renewable energy solutions, partnerships opportunities,
           or career information – our team is here to help. Reach out to us, and we'll get back to you shortly.
         </p>
       </div>
