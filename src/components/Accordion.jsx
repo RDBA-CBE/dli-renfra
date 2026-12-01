@@ -5,6 +5,7 @@ import { motion } from "framer-motion"
 import { ChevronDown } from "lucide-react"
 
 const AccordionItem = ({ title, isOpen, onClick, children }) => {
+  
   return (
     <div className="border-b border-border">
       <button
