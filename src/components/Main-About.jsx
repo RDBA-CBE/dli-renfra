@@ -190,7 +190,7 @@ Training Provider
           
           <div className="p-6 md:p-8 space-y-3 leading-relaxed text-[#293E52]">
             <p className="leading-relaxed text-center lg:text-left">
-              DLI is part of Speed Team Group, a fast-growing group of companies in the renewable landscape providing a boutique of solutions and services ranging from wind and solar project development, manufacturing of solar panels and BESS, construction of renewable projects, sourcing of electrical equipment and operation and maintenance. Derrick Lifters India focuses on delivering innovation, sustainability, and excellence in energy solutions through its businesses. 
+              DLI is a fast-growing group of companies in the renewable landscape providing a boutique of solutions and services ranging from wind and solar project development, manufacturing of solar panels and BESS, construction of renewable projects, sourcing of electrical equipment and operation and maintenance. Derrick Lifters India focuses on delivering innovation, sustainability, and excellence in energy solutions through its businesses. 
             </p>
 
             <p className="leading-relaxed text-center lg:text-left"> 

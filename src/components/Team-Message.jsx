@@ -10,7 +10,7 @@
 //     image: "/images/md.png",
 //     name: "Mr. Muthuraj Periyasamy",
 //     designation: "Chairman & Managing Director",
-//     team: "Speed Team",
+//     team: "",
 //     title: "MD Message",
 //     paragraphs: [
 //       {
@@ -225,7 +225,7 @@ const tabsData = [
     image: "/images/muthuraj-periyasamy.webp",
     name: "Mr. Muthuraj Periyasamy",
     designation: "Chairman & Managing Director",
-    team: "Speed Team",
+    team: "",
     title: "CMD Message",
     paragraphs: [
       {
@@ -242,7 +242,7 @@ const tabsData = [
     image: "/images/jayendran-periyasamy.webp",
     name: "Mr. Jayendran Periyasamy",
     designation: "Joint Managing Director",
-    team: "Speed Team",
+    team: "",
     title: "JMD Message",
     paragraphs: [
       {
@@ -264,7 +264,7 @@ const tabsData = [
         alt: "Management Member 1",
         name: "Mr. Muthuraj Periyasamy",
         position: "Chairman & Managing Director",
-        company: "Speed Team",
+        company: "",
       },
       {
         id: 2,
@@ -272,7 +272,7 @@ const tabsData = [
         alt: "Management Member 2",
         name: "Mr. Jayendran Periyasamy",
         position: "Joint Managing Director",
-        company: "Speed Team",
+        company: "",
       },
       // {
       //   id: 3,
@@ -280,7 +280,7 @@ const tabsData = [
       //   alt: "Management Member 3",
       //   name: "Mr. Surendran Durai",
       //   position: "Service Manager",
-      //   company: "Speed Team",
+      //   company: "",
       // },
     ],
   },

@@ -4,10 +4,10 @@ import { TeamCard } from "@/components/Corporate";
 const teams = [
   // {
   //   id: 1,
-  //   title: "Speed Team Group",
+  //   title: " Group",
   //       website: { name: "www.speedteamgroup.com", url: "https://www.speedteamgroup.com" },
   //   description:
-  //     "Speed Team Group is dedicated to creating a sustainable future through advanced renewable energy solutions. We specialize in solar PV systems and other clean energy projects, ensuring efficiency, reliability, and innovation at every stage. Our mission is to make clean energy accessible and affordable, reducing carbon footprints across communities. With a focus on quality and sustainability. ",
+  //     " Group is dedicated to creating a sustainable future through advanced renewable energy solutions. We specialize in solar PV systems and other clean energy projects, ensuring efficiency, reliability, and innovation at every stage. Our mission is to make clean energy accessible and affordable, reducing carbon footprints across communities. With a focus on quality and sustainability. ",
   //   image: "/images/cor1.png",
   //   logo: "/images/speed-logo.png",
   // },
@@ -16,7 +16,7 @@ const teams = [
   //   title: "G Wind",
   //       website: { name: "www.speedteamgroup.com", url: "https://www.speedteamgroup.com" },
   //   description:
-  //     "Speed Team Group is dedicated to creating a sustainable future through advanced renewable energy solutions. We specialize in solar PV systems and other clean energy projects, ensuring efficiency, reliability, and innovation at every stage. Our mission is to make clean energy accessible and affordable, reducing carbon footprints across communities. With a focus on quality and sustainability. ",
+  //     " Group is dedicated to creating a sustainable future through advanced renewable energy solutions. We specialize in solar PV systems and other clean energy projects, ensuring efficiency, reliability, and innovation at every stage. Our mission is to make clean energy accessible and affordable, reducing carbon footprints across communities. With a focus on quality and sustainability. ",
   //   image: "/images/cor2.png",
   //   logo: "/images/speed-logo.png",
   // },
@@ -34,7 +34,7 @@ const teams = [
   //   title: "Wandse",
   //       website: { name: "www.speedteamgroup.com", url: "https://www.speedteamgroup.com" },
   //   description:
-  //     "Speed Team Group is dedicated to creating a sustainable future through advanced renewable energy solutions. We specialize in solar PV systems and other clean energy projects, ensuring efficiency, reliability, and innovation at every stage. Our mission is to make clean energy accessible and affordable, reducing carbon footprints across communities. With a focus on quality and sustainability. ",
+  //     " Group is dedicated to creating a sustainable future through advanced renewable energy solutions. We specialize in solar PV systems and other clean energy projects, ensuring efficiency, reliability, and innovation at every stage. Our mission is to make clean energy accessible and affordable, reducing carbon footprints across communities. With a focus on quality and sustainability. ",
   //   image: "/images/cor2.png",
   //   logo: "/images/wandse-logo.webp",
   // },
@@ -64,7 +64,7 @@ export default function CorporateMain() {
       {/* Header Section */}
       <section className="py-12">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-          {/* <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-6 text-balance">Speed Team Group</h1> */}
+          {/* <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-6 text-balance"> Group</h1> */}
           <p className="text-sm sm:text-sm md:text-base lg:text-base text-[#293E52] leading-relaxed text-pretty text-center max-w-6xl mx-auto">
            Derrick Lifters India is a diversified organization committed to driving growth through innovation, sustainability, and technological excellence. With a strong presence across multiple industries, the group continuously invests in forward-thinking solutions that create long-term value for businesses, communities, and the environment. Guided by a vision of progress with purpose, Derrick Lifters India blends expertise, integrity, and innovation to build a smarter and more sustainable future.
           </p>
