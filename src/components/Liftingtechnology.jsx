@@ -402,7 +402,7 @@ function DLIServicePages() {
       <section className="md:mb-16 mb-8">
         <SectionHeading>Craneless Lifting</SectionHeading>
         <p className="mb-6 max-w-5xl text-sm leading-relaxed text-[#293E52]/80 sm:text-base lg:text-lg">
-           introduced crane-less major component replacement (MCR) technology in 2011. What began with smaller 225 kW turbines evolved into a solution for modern multi-MW wind turbine generators, reducing operational costs and downtime while supporting more than a decade of field operations.
+           Introduced crane-less major component replacement (MCR) technology in 2011. What began with smaller 225 kW turbines evolved into a solution for modern multi-MW wind turbine generators, reducing operational costs and downtime while supporting more than a decade of field operations.
         </p>
         <StatGrid items={achievements} />
         <div className="grid md:grid-cols-3 gap-4 md:gap-6 mt-6">
