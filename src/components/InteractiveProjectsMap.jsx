@@ -8,14 +8,51 @@ import { Sun, Wind } from "lucide-react"
 // ============================================================
 
 export const COMPLETED_PROJECTS = [
-  { id: "c-chennai", city: "Chennai", value: "", type: "solar", x: 86.85, y: 12.69, side: "right" },
-  { id: "c-tenkasi", city: "Tenkasi", value: "", type: "solar", x: 23.58, y: 85.78, side: "left" },
-]
+  { id: "c-gujarat", city: "Gujarat", value: "", type: "solar", lat: 23.2230, lng: 72.6500, side: "left" },
+  { id: "c-maharashtra", city: "Maharashtra", value: "", type: "solar", lat: 19.0760, lng: 72.8777, side: "left" },
+  { id: "c-karnataka", city: "Karnataka", value: "", type: "solar", lat: 12.9716, lng: 77.5946, side: "right" },
+  { id: "c-andhra-pradesh", city: "Andhra Pradesh", value: "", type: "solar", lat: 16.5412, lng: 80.5154, side: "right" },
+  { id: "c-madhya-pradesh", city: "Madhya Pradesh", value: "", type: "solar", lat: 23.2599, lng: 77.4126, side: "right" },
+  { id: "c-rajasthan", city: "Rajasthan", value: "", type: "solar", lat: 26.9124, lng: 75.7873, side: "left" },
+];
 
-export const ONGOING_PROJECTS = [
-  { id: "o-chennai", city: "Chennai", value: "", type: "solar", x: 86.85, y: 12.69, side: "right" },
-  { id: "o-tenkasi", city: "Tenkasi", value: "", type: "solar", x: 23.58, y: 85.78, side: "left" },
-]
+export const ONGOING_PROJECTS =  [
+  { id: "c-gujarat", city: "Gujarat", value: "", type: "solar", lat: 23.2230, lng: 72.6500 },
+  { id: "c-maharashtra", city: "Maharashtra", value: "", type: "solar", lat: 19.0760, lng: 72.8777 },
+  { id: "c-karnataka", city: "Karnataka", value: "", type: "solar", lat: 12.9716, lng: 77.5946 },
+  { id: "c-andhra-pradesh", city: "Andhra Pradesh", value: "", type: "solar", lat: 16.5412, lng: 80.5154 },
+  { id: "c-madhya-pradesh", city: "Madhya Pradesh", value: "", type: "solar", lat: 23.2599, lng: 77.4126 },
+  { id: "c-rajasthan", city: "Rajasthan", value: "", type: "solar", lat: 26.9124, lng: 75.7873 },
+];
+
+// ============================================================
+// INDIA MAP PROJECTION: matches the projection used to draw /images/india-map.svg
+// Longitude is scaled by cos(22°) so the outline keeps its proportions.
+// ============================================================
+
+const INDIA_MAP = {
+  lonScale: 0.9271838545667874,
+  minX: 63.14173254697088,
+  minY: -37.07695799999999,
+  scale: 36.826393046473875,
+  padding: 20,
+  width: 1040,
+  height: 1108,
+}
+
+function getMarkerPosition(project) {
+  if (typeof project.lat !== "number" || typeof project.lng !== "number") {
+    return { x: project.x, y: project.y }
+  }
+
+  const x = (project.lng * INDIA_MAP.lonScale - INDIA_MAP.minX) * INDIA_MAP.scale + INDIA_MAP.padding
+  const y = (-project.lat - INDIA_MAP.minY) * INDIA_MAP.scale + INDIA_MAP.padding
+
+  return {
+    x: (x / INDIA_MAP.width) * 100,
+    y: (y / INDIA_MAP.height) * 100,
+  }
+}
 
 // ============================================================
 // ICONS: Matching the exact graphics from completed-map.png & ongoing-map.png
@@ -114,8 +151,11 @@ function CalloutCard({ project, isHovered, onHover, onLeave }) {
 // ============================================================
 
 function ProjectMap() {
-  const projects = COMPLETED_PROJECTS
-  const mapSvgUrl = "/images/tamil-nadu-completed.svg"
+  const projects = COMPLETED_PROJECTS.map((project) => ({
+    ...project,
+    ...getMarkerPosition(project),
+  }))
+  const mapSvgUrl = "/images/india-map.svg"
 
   const [activeId, setActiveId] = useState(null)
 
@@ -148,10 +188,10 @@ function ProjectMap() {
 
         {/* CENTER MAP */}
         <div className="flex flex-col items-center justify-between gap-2">
-          <div className="relative w-full max-w-[520px] aspect-[1640/2032] mx-auto select-none">
+          <div className="relative w-full max-w-[520px] aspect-[1040/1108] mx-auto select-none">
             <img
               src={mapSvgUrl}
-              alt="Tamil Nadu Map"
+              alt="India Map"
               className="w-full h-full object-contain drop-shadow-sm pointer-events-none"
             />
             {projects.map((project) => {
@@ -211,10 +251,10 @@ function ProjectMap() {
 
       {/* ================= MOBILE: map full width + cards grid below ================= */}
       <div className="md:hidden my-4 flex flex-col items-center gap-4">
-        <div className="relative w-full max-w-[360px] aspect-[1640/2032] select-none">
+        <div className="relative w-full max-w-[360px] aspect-[1040/1108] select-none">
           <img
             src={mapSvgUrl}
-            alt="Tamil Nadu Map"
+            alt="India Map"
             className="w-full h-full object-contain drop-shadow-sm pointer-events-none"
           />
           {projects.map((project) => {
@@ -278,7 +318,7 @@ function ProjectMap() {
 
 export default function InteractiveProjectsMap({ title }) {
   return (
-    <section className="w-[90%] mx-auto pb-8 sm:pb-16">
+    <section className="w-[90%] mx-auto pb-8 sm:pb-16 !mt-10">
       {title && (
         <h2 className="mb-6 text-center text-2xl font-bold text-[#293E52] md:text-3xl">
           {title}
