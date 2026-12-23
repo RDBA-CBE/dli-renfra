@@ -154,10 +154,7 @@ export default function ProjectsSection() {
             {visibleProjects.map((project) => renderCard(project))}
           </div>
         )}
-        <InteractiveProjectsMap
-          status={statusTab}
-          isNewWtg
-        />
+        <InteractiveProjectsMap />
       </div>
     </section>
   );
